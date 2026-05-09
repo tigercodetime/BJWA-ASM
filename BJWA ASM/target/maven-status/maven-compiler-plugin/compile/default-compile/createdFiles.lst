@@ -1,0 +1,5 @@
+com/bjwa/asm/model/Employee.class
+com/bjwa/asm/service/EmployeeService.class
+com/bjwa/asm/controller/EmployeeController.class
+com/bjwa/asm/EmployeeAsmApplication.class
+com/bjwa/asm/model/EmployeeUpdateRequest.class
